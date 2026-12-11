@@ -1,26 +1,12 @@
 {
-  "name": "bloodbridge-backend",
+  "name": "bloodbridge",
   "version": "1.0.0",
-  "description": "BloodBridge REST API - Express, PostgreSQL, JWT Authentication",
-  "main": "server.js",
-  "type": "module",
+  "description": "BloodBridge - Smart Emergency Blood Donor Platform (PERN Stack)",
+  "private": true,
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js",
-    "init-db": "node database/initDb.js"
-  },
-  "dependencies": {
-    "bcryptjs": "^2.4.3",
-    "cors": "^2.8.5",
-    "dotenv": "^16.4.7",
-    "drizzle-orm": "^0.45.4",
-    "express": "^4.21.2",
-    "express-validator": "^7.2.1",
-    "jsonwebtoken": "^9.0.2",
-    "pg": "^8.13.1",
-    "pg-mem": "^3.0.4"
-  },
-  "devDependencies": {
-    "drizzle-kit": "^0.31.11"
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "frontend": "npm --prefix frontend run dev",
+    "backend": "npm --prefix backend run dev"
   }
 }
